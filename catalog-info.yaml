@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "raya-app-135"
+  description: "akan dipakai sebagai deskripsi repo GitHub & katalog"
+  tags:
+    - bank-raya
+    - java
+    - openshift
+  annotations:
+    bankraya.co.id/tech-stack: "Java + OpenShift"
+spec:
+  type: service
+  owner: "group:default/squad-raya-dev"
+  lifecycle: experimental
